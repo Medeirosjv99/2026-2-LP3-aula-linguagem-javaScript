@@ -1,0 +1,1 @@
+// 7) Leia 5 números, armazene em um array e depois multiplique todos os elementos por um valor informado pelo usuário.
